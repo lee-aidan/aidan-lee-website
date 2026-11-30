@@ -159,6 +159,11 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ---------- Entry (Experience/Education/Certification/Project) ---------- */
 .entries { display: flex; flex-direction: column; gap: 32px; }
+/* Sub-groups inside a section (Publications: Manuscripts / Abstracts) */
+.subsection { display: flex; flex-direction: column; gap: 20px; }
+.subsection + .subsection { margin-top: 16px; }
+.subhead { margin: 0; font: 500 14px/1.6 var(--mono); letter-spacing: -0.02em; text-transform: uppercase; color: var(--muted); }
+.meta .flag { font-weight: 500; color: var(--text); }
 .entry { display: flex; gap: 12px; align-items: flex-start; }
 /* Logos match the Skills / Stack tiles: 40×40, 10px radius */
 .entry__logo { flex: none; width: 40px; height: 40px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; }
