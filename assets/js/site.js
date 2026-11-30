@@ -24,12 +24,13 @@
       timeZone: "America/Los_Angeles",
       hour: "numeric",
       minute: "2-digit",
+      second: "2-digit",
       hour12: true,
       timeZoneName: "short",
     });
     const tick = () => {
       const parts = Object.fromEntries(fmt.formatToParts(new Date()).map((p) => [p.type, p.value]));
-      clock.textContent = `${parts.hour}:${parts.minute} ${parts.dayPeriod.toUpperCase()} ${parts.timeZoneName}`;
+      clock.textContent = `${parts.hour}:${parts.minute}:${parts.second} ${parts.dayPeriod.toUpperCase()} ${parts.timeZoneName}`;
     };
     tick();
     setInterval(tick, 1000);
