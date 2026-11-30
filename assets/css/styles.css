@@ -26,7 +26,7 @@
   --bg: #ffffff;            /* Background Color */
   --text: #121212;          /* Main Color */
   --muted: #7e7e7e;         /* Secondary Color */
-  --dash: #e8e8e8;          /* Dash · Border */
+  --dash: #dedede;          /* Dash · Border (a touch darker than Framer's #e8e8e8) */
   --pill-border: #e3e1e1;   /* Skill (Pill) / Border */
   --pill-bg: #fafafa;       /* Skill (Pill) / Background */
   --title: #000000;         /* Heading 4 renders pure black in the template */
@@ -139,6 +139,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .rich li { position: relative; padding-left: 16px; }   /* dot sits on the title's left edge */
 .rich li::before { content: ""; position: absolute; left: 0; top: 10px; width: 5px; height: 5px; border-radius: 50%; background: var(--muted); }
 .rich li + li { margin-top: 6px; }
+.justify p { text-align: justify; }
 .rich a { color: var(--text); text-decoration: underline; text-decoration-color: var(--pill-border); text-underline-offset: 3px; }
 .rich strong { font-weight: 500; color: var(--text); }
 
