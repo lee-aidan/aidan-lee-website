@@ -1,316 +1,91 @@
-<!-- cv.html -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aidan Lee | CV</title>
-  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <title>Aidan Lee | Resume</title>
+  <meta name="description" content="Resume of Aidan Lee: experience, publications, education and skills." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://lee-aidan.github.io/aidan-lee-website/cv.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aidan Lee | Resume" />
+  <meta property="og:description" content="Resume of Aidan Lee: experience, publications, education and skills." />
+  <meta property="og:url" content="https://lee-aidan.github.io/aidan-lee-website/cv.html" />
+  <meta property="og:image" content="https://lee-aidan.github.io/aidan-lee-website/assets/img/headshot.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/styles.css?v=9" />
+  <script>document.documentElement.classList.add("js")</script>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<body class="cv-page">
-
-  <!-- Header (same as other pages) -->
-  <header class="site-header">
-    <div class="site-inner">
-      <nav class="nav" aria-label="Site navigation">
-        <div class="nav-links">
-          <a href="./index.html" class="nav-link">About</a>
-          <a href="./projects/projects.html" class="nav-link">Projects</a>
-          <a href="./cv.html" class="nav-link active">CV</a>
-          <a href="./contact.html" class="nav-link">Contact</a>
-        </div>
-      </nav>
-    </div>
+  <header>
+    <nav class="band" aria-label="Site"><div class="cell cell--header" data-reveal>
+      <ul class="nav"><li><a href="index.html">About</a></li><li><a href="cv.html" aria-current="page">Resume</a></li><li><a href="projects/projects.html">Projects</a></li></ul>
+    </div></nav>
   </header>
 
-  <!-- CV -->
-  <main class="cv-section">
-    <div class="site-inner">
-      <div class="cv-container">
-
-        <header class="cv-header projects-header">
-          <h1 class="cv-title projects-page-title">Curriculum Vitae</h1>
-          <p class="projects-subtitle">
-            <em>Last updated: February 25, 2026.</em>
-          </p>
-        </header>
-
-        <!-- Skills -->
-        <section class="cv-block" aria-label="Skills">
-        <h2 class="cv-heading">Skills</h2>
-
-        <div class="cv-two-col">
-            <ul class="cv-list">
-            <li>
-                <strong>Python:</strong>
-                pandas, NumPy, SciPy, statsmodels, scikit-learn, PyTorch, SpaCy
-            </li>
-            <li>
-                <strong>R:</strong>
-                tidyverse, ggplot2, survey, survival, lme4, tidymodels, multcomp, car
-            </li>
-            <li>
-                <strong>SQL:</strong>
-                SQLite, PostgreSQL, Snowflake SQL
-            </li>
-            <li>
-                <strong>Big Data & Cloud:</strong>
-                Apache Spark, SparkR, PySpark, AWS, parallelization
-            </li>
-            <li>
-                <strong>GIS:</strong>
-                ArcGIS, R (raster, sf), Python (GeoPandas)
-            </li>
-            <li>
-                <strong>Visualization & Tools:</strong>
-                Tableau, Power BI, Git/GitHub, JavaScript, HTML, CSS, LaTeX, SAS, SPSS
-            </li>
-            </ul>
-
-            <ul class="cv-list">
-            <li>
-                <strong>Statistical & Bayesian Analysis:</strong>
-                generalized linear models, survival analysis, Bayesian modeling, post-stratification weighting
-            </li>
-            <li>
-                <strong>Experimental Design & Causal Inference:</strong>
-                study design, observational analysis, causal structure, model diagnostics
-            </li>
-            <li>
-                <strong>Machine Learning & AI:</strong>
-                supervised/unsupervised learning, deep learning, neural nets, LLMs, AI Agents, NLP, OCR, time-series modeling
-            </li>
-            <li>
-                <strong>Health Data & Interoperability:</strong>
-                EHR, claims data, ICD-9/10 CM, SNOMED CT, CPT, RxNorm, LOINC HL7, FHIR
-            </li>
-            </ul>
-        </div>
-        </section>
-
-        <!-- Education -->
-        <section class="cv-block" aria-label="Education">
-          <h2 class="cv-heading">Education</h2>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">University of California, Berkeley — School of Public Health</h3>
-              <span class="cv-dates">Aug 2025–May 2026</span>
-            </div>
-
-            <p class="cv-role">
-              <strong>M.P.H. Epidemiology &amp; Biostatistics; Graduate Certificate in Health Management</strong> 
-            </p>
-
-            <ul class="cv-bullets">
-              <li>
-                <strong>Select Coursework:</strong>
-                Biostatistics, Causal Inference for Public Health, Applied Machine Learning, Healthcare Information Systems,
-                Epidemiologic Methods and Analysis, Multivariate Statistics, GIS and Spatial Analysis, Data Management, Health Care Finance, 
-                Strategic Management and the Health Sector 
-              </li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">University of California, Berkeley — College of Letters &amp; Science</h3>
-              <span class="cv-dates">Aug 2021–May 2025</span>
-            </div>
-
-            <p class="cv-role">
-              <strong>B.A. Public Health, Honors; Data Science Minor</strong> 
-            </p>
-
-            <ul class="cv-bullets">
-              <li>
-                <strong>Select Coursework:</strong>
-                Epidemiology and Human Disease, Health Policy and Management, Principles and Techniques of Data Science, Probability and Statistics, 
-                Computer Programs, Linear Algebra and Differential Equations, Data Ethics, Biochemistry and Molecular Biology, General and Organic Chemistry
-              </li>
-            </ul>
-          </div>
-
-        </section>
-
-        <!-- Experience -->
-        <section class="cv-block" aria-label="Experience">
-          <h2 class="cv-heading">Experience</h2>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">Remais Lab at UC Berkeley</h3>
-              <span class="cv-dates">Sep 2023–Present</span>
-            </div>
-            <p class="cv-role"><strong>Researcher</strong></p>
-            <ul class="cv-bullets">
-              <li>Designed and operated scalable, pipelines to analyze 20+ years of HCUP National Inpatient Sample EHR data for high-throughput population health analysis.</li> 
-              <li>Built and documented Spark utilities to support secure cloud-based analysis of Oracle Cerner Real World EHR, enabling secure, controlled team access.</li> 
-              <li>Engineered webscraping tools for diagnostic code normalization, streamlining disease coding and reducing misclassification in analyses and surveillance.</li> 
-              <li>Supported studies of invasive fungal diseases by applying GLMs and Bayesian post-stratification weighting to generate adjusted national incidence estimates.</li> 
-              <li>Led automation of a predictive modeling pipeline for Valley Fever, integrating climate and case surveillance data to deliver reproducible, version-controlled forecasts that provided early warnings and preventive strategies for public health and environmental safety stakeholders.</li> 
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">D-Lab at UC Berkeley</h3>
-              <span class="cv-dates">Aug 2025–Present</span>
-            </div>
-            <p class="cv-role"><strong>Data Science Consultant</strong></p>
-            <ul class="cv-bullets">
-              <li>Collaborate with faculty, research teams, and graduate students to translate complex statistical methods into actionable insights for academic projects.</li>
-              <li>Provide consulting support across statistical modeling, causal inference, ML, and applied research design, handling 30+ consulting tickets per semester.</li>
-              <li>Helped researchers integrate large language models (LLMs) into project workflows to support text analysis, automation, and research productivity.</li>
-              <li>Manage consulting tickets using GitHub request repository to standardize workflows, ensuring transparent collaboration and reliable project records.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">UC Berkeley School of Public Health</h3>
-              <span class="cv-dates">Aug 2025-Dec 2025</span>
-            </div>
-            <p class="cv-role"><strong>Graduate Student Instructor</strong> <em>(PH 142: Introduction to Probability and Statistics for Biology and Public Health)</em></p>
-            <ul class="cv-bullets">
-              <li>Taught and facilitated graduate and upper-division biostatistics course, equipping students with core statistical concepts and their health applications.</li>
-              <li>Developed detailed lesson plans and instructional materials, leading 2 weekly lab sections focused on applied statistical computing and R programming.</li>
-              <li>Created R scripts for assignments, laboratory exercises, and exam material, pushing them to GitHub to facilitate reproducibility and teaching team access.</li>
-              <li>Provided individualized guidance on final projects, meeting throughout the semester to support design, statistical analysis, and scientific communication.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">Marin County Health &amp; Human Services</h3>
-              <span class="cv-dates">Nov 2024–May 2025</span>
-            </div>
-            <p class="cv-role"><strong>Informatics Fellow</strong></p>
-            <ul class="cv-bullets">
-              <li>Created a department-wide data inventory repository to document data pipelines, supporting future county standardization and automation efforts.</li>
-              <li>Built automated R/Python pipelines using OCR to extract data from Poison Control and Coroner’s Office PDFs, improving surveillance capability and speed.</li>
-              <li>Designed NLP models to identify and characterize bystander CPR events in EMS narratives, enabling novel analyses of pre-hospital intervention patterns.</li>
-              <li>Blueprinted and trialed PyTorch scripts for extracting data from handwritten forms, utilizing image preprocessing and neural handwriting recognition models.</li>
-              <li>Developed and maintained interactive Power BI and Tableau dashboards that delivered timely surveillance insights to internal teams and external partners.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">OtisHealth</h3>
-              <span class="cv-dates">Aug 2024–Dec 2024</span>
-            </div>
-            <p class="cv-role"><strong>Healthcare Consultant</strong></p>
-            <ul class="cv-bullets">
-              <li>Built machine learning models utilizing time-series actigraphy data to classify depressive states, highlighting wearables' role in early mental health detection.</li>
-              <li>Conducted meta-analysis on patient-reported and wearable data, assessing integration methods, data quality challenges, and clinical adoption in healthcare.</li>
-              <li>Deployed Qualtrics survey capturing physical activity and mental health data from 4,000+ Bay Area residents, garnering actionable insights for stakeholders.</li>
-              <li>Synthesized findings into strategic recommendations for integrating patient-reported data into health infrastructure, bridging research and policy translation.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">UCSF Department of Epidemiology and Biostatistics</h3>
-              <span class="cv-dates">May 2023-July 2023</span>
-            </div>
-            <p class="cv-role"><strong>Research Fellow</strong></p>
-            <ul class="cv-bullets">
-              <li>Completed graduate-level training in research design via <em>EPI 202: Designing Clinical Research,</em> with emphasis on causal structure and protocol development.</li>
-              <li>Evaluated real-world clinical and population health studies through cohort-based discussion, emphasizing model assumptions and statistical interpretations.</li>
-              <li>Conducted an in-depth literature review and methodological critique of my mentor’s faculty-led study on healthcare utilization among adults experiencing homelessness, evaluating study design, sampling, weighting, and modeling strategy, and presented findings to peers.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3 class="cv-org">Medical Reallocation Initiative</h3>
-              <span class="cv-dates">Feb 2022–May 2024</span>
-            </div>
-            <p class="cv-role"><strong>Chief Operating Officer</strong></p>
-            <ul class="cv-bullets">
-              <li>Supported the organization's global impact by redistributing $2M+ in surplus medical supplies to underserved countries through organized volunteer events.</li>
-              <li>Organized developmental project with professor Hanan Maclaren to establish a clinic in Sierra Leone, Africa by providing fundraising and medical supplies.</li>
-              <li>Spearheaded external partnership with NGO 33 Spine Align, supporting critical spinal orthopedic care in West Africa by creating a medical supply pipeline.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- Publications -->
-        <section class="cv-block" aria-label="Publications">
-        <h2 class="cv-heading">Publications</h2>
-
-        <!-- Published -->
-        <div class="cv-entry">
-            <div class="cv-entry-head">
-            <h3 class="cv-org">Peer-Reviewed Publications</h3>
-            <span class="cv-dates"></span>
-            </div>
-
-            <ul class="cv-bullets">
-                <li>
-                    Bartels JGE, Camponuri SK, Snow TT, Morgan Bustamante BL, Kane NJ,
-                    Reynolds RM, <strong>Lee A</strong>, Hoffman MA, White TC, Remais JV,
-                    Head JR. (2025).
-                    <em>Updating the Epidemiology of Blastomycosis and Histoplasmosis in the
-                    United States Using National Electronic Health Record Data, 2013–2023.</em>
-                    <span>The Journal of Infectious Diseases.</span>
-                    <a href="https://doi.org/10.1093/infdis/jiaf472" target="_blank" rel="noopener noreferrer">
-                    <u>https://doi.org/10.1093/infdis/jiaf472.</u>
-                    </a>
-                </li>
-
-                <li>
-                    Morgan Bustamante BL, Martinez EG, <strong>Lee A</strong>, Kane NJ,
-                    Camponuri SK, Reynolds RM, Snow TT, Bartels JGE, Hoffman M,
-                    Remais J, et al. (2026).
-                    <em>Epidemiology of Aspergillosis Diagnoses in U.S. Adults Using a National
-                    EHR Database, 2013–2023.</em>
-                    <span>Open Forum Infectious Diseases.</span>
-                    <a href="https://doi.org/10.1093/ofid/ofag094" target="_blank" rel="noopener noreferrer">
-                    <u>https://doi.org/10.1093/ofid/ofag094.</u>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- In Review -->
-        <div class="cv-entry">
-            <div class="cv-entry-head">
-            <h3 class="cv-org">Manuscripts Under Review</h3>
-            <span class="cv-dates"></span>
-            </div>
-
-            <ul class="cv-bullets">
-            <li>
-                Morgan Bustamante BL, Bartels JGE, <strong>Lee A</strong>, Kane NJ,
-                Reynolds RM, White TC, Hoffman MA, Head JR, Remais JV. (2025).
-                <em>
-                A Comparative Analysis Estimating Aspergillosis and Histoplasmosis
-                Encounters among Inpatients in the United States Using Multi-Regional
-                Electronic Health Record and National Discharge Data, 2014–2020.
-                </em>
-                <span>AJE Advances: Research in Epidemiology.</span>
-            </li>
-            </ul>
-        </div>
-        </section>
-
-        <!-- Licenses & Certifications -->
-        <section class="cv-block" aria-label="Licenses and Certifications">
-          <h2 class="cv-heading">Licenses &amp; Certifications</h2>
-
-          <ul class="cv-bullets">
-            <li>CCPHIT — Public Health Informatics & Data Systems Certificate (Issued May 2025)</li>
-            <li>CITI — Biomedical Research Certification (Issued Oct 2024)</li>
-            <li>CITI — Social &amp; Behavioral Research Certification (Issued Oct 2024)</li>
-          </ul>
-        </section>
-
+  <main id="main">
+    <div class="band"><div class="cell page-title" data-reveal>
+      <h1 class="t-h1">Resume</h1>
+      <p class="t-body">Last updated November 29, 2026.</p>
+    </div></div>
+    <section class="band" aria-labelledby="s-experience"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-experience">Experience</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/oak-street-health.svg?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Population Health Analyst</h3></div><p class="t-line meta"><span>Oak Street Health</span><span aria-hidden="true">·</span><span>Specialty Care</span><span aria-hidden="true">·</span><span>Jul 2026–Now</span></p></div><div class="t-body rich"><ul><li>Lead the partnership with H1, a provider-data vendor; designed a pilot on 2,064 internal locations missing from H1 to test how its machine-learning model scores net-new records, and operationalized the output for automated directory cleansing.</li><li>Compared field verification against vendor data in two markets and found that H1 records with confidence scores of 4 or higher cut field-flagged records in half; evaluated web search and AI tools as a replacement for manual checks.</li><li>Traced high-volume referral fax failures to backend connections rather than bad directory data by isolating numbers that matched across internal and H1 records and confirming them with automated pinging, preventing unnecessary directory changes.</li><li>Partnered with Engineering on an API extraction tool that pulls specialist data for 30,000 NPIs on demand, cutting pulls from weeks to hours; launched an audit of our custom H1 index for frozen and duplicate records.</li><li>Mapped undocumented specialist data flows from source systems into Epic and out to the field with data stewards and engineers, surfacing sync gaps such as manually added facilities that never synced back upstream.</li><li>Led root-cause analyses of Epic referral workflows with clinical and product teams, covering imaging orders, OB/GYN referral logic and market-specific imaging defaults, so teams could resolve ordering friction.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/uc-berkeley.jpg?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Researcher</h3></div><p class="t-line meta"><span>Remais Lab, UC Berkeley</span><span aria-hidden="true">·</span><span>Sep 2023–Jul 2026</span></p></div><div class="t-body rich"><ul><li>Built and documented Spark utilities for secure, cloud-based analysis of national Oracle Cerner Real World EHR data, giving the team controlled, reproducible access.</li><li>Estimated national and state prevalence of invasive fungal diseases from EHR and Census data using GLMs and Bayesian post-stratification; co-authored 3 papers, 2 published (<em>J Infect Dis</em>, <em>Open Forum Infect Dis</em>) and 1 under review.</li><li>Automated a predictive modeling pipeline for Valley fever that combines climate and case surveillance data into reproducible, version-controlled forecasts for public health stakeholders.</li><li>Engineered a web-scraping pipeline that maps ICD-9 and SNOMED CT codes to ICD-10 with rule-based validation, standardizing case definitions across legacy and current records.</li><li>Designed scalable pipelines to analyze 20+ years of HCUP National Inpatient Sample data and benchmark EHR-derived estimates against national inpatient trends.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/d-lab.png?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Data Science Consultant</h3></div><p class="t-line meta"><span>D-Lab, UC Berkeley</span><span aria-hidden="true">·</span><span>Aug 2025–May 2026</span></p></div><div class="t-body rich"><ul><li>Advised faculty and graduate researchers on statistical modeling, causal inference, machine learning and study design across 30+ consulting requests per semester.</li><li>Helped researchers build large language models into text-analysis and automation workflows.</li><li>Translated technical methods into clear recommendations for non-technical research teams, tracking every request through a GitHub-based intake repository.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/uc-berkeley.jpg?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Graduate Student Instructor</h3></div><p class="t-line meta"><span>UC Berkeley School of Public Health</span><span aria-hidden="true">·</span><span>Aug–Dec 2025</span></p></div><div class="t-body rich"><ul><li>Taught PH 142: Introduction to Probability and Statistics for Biology and Public Health, leading 2 weekly lab sections on applied statistical computing in R.</li><li>Wrote R-based assignments, labs and exams, version-controlled on GitHub for reproducibility across the teaching team.</li><li>Advised students on final projects spanning study design, statistical analysis and scientific communication.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/marin-county.png?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Informatics Fellow</h3></div><p class="t-line meta"><span>Marin County Health &amp; Human Services</span><span aria-hidden="true">·</span><span>Nov 2024–May 2025</span></p></div><div class="t-body rich"><ul><li>Built NLP models to identify and characterize bystander CPR events in free-text EMS narratives, enabling new analyses of pre-hospital intervention.</li><li>Automated R/Python OCR pipelines that turned more than a decade of Poison Control and Coroner's Office PDFs into structured data for overdose surveillance, saving weeks of manual data entry.</li><li>Prototyped PyTorch handwriting-recognition models to extract data from handwritten forms.</li><li>Developed and maintained Power BI and Tableau dashboards for internal teams and external partners.</li><li>Created a department-wide data inventory documenting data sources and pipelines to support standardization and automation.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/otishealth.jpg?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Healthcare Consultant</h3></div><p class="t-line meta"><span>OtisHealth</span><span aria-hidden="true">·</span><span>Aug–Dec 2024</span></p></div><div class="t-body rich"><ul><li>Built machine learning models on time-series wearable (actigraphy) data to classify depressive states.</li><li>Conducted a meta-analysis of patient-reported and wearable data, assessing integration methods, data quality and clinical adoption.</li><li>Deployed a Qualtrics survey capturing physical activity and mental health data from 4,000+ Bay Area residents, and turned the findings into recommendations for integrating patient-reported data into care.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/ucsf.svg?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Research Fellow</h3></div><p class="t-line meta"><span>UCSF Epidemiology &amp; Biostatistics</span><span aria-hidden="true">·</span><span>May–Jul 2023</span></p></div><div class="t-body rich"><ul><li>Completed graduate-level training in clinical research design (EPI 202: Designing Clinical Research), emphasizing causal structure and protocol development.</li><li>Critiqued a faculty-led study of healthcare utilization among adults experiencing homelessness, covering design, sampling, weighting and modeling, and presented findings to peers.</li></ul></div></div></div></article>
+      <article class="entry"><div class="entry__logo"><img src="assets/img/logos/mri.png?v=5" alt="" width="40" height="40" loading="lazy" decoding="async" /></div><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Chief Operating Officer</h3></div><p class="t-line meta"><span>Medical Reallocation Initiative</span><span aria-hidden="true">·</span><span>Feb 2022–May 2024</span></p></div><div class="t-body rich"><ul><li>Redistributed $2M+ in surplus medical supplies to underserved countries through volunteer events.</li><li>Organized a project with Professor Hanan Maclaren to establish a clinic in Sierra Leone through fundraising and medical supplies.</li><li>Built a partnership with NGO 33 Spine Align, creating a medical supply pipeline for spinal orthopedic care in West Africa.</li></ul></div></div></div></article>
       </div>
-    </div>
+    </div></section>
+    <section class="band" aria-labelledby="s-publications"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-publications">Publications</h2>
+      <div class="entries">
+      <a class="entry" href="https://doi.org/10.1093/infdis/jiaf472" target="_blank" rel="noopener noreferrer"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Updating the Epidemiology of Blastomycosis and Histoplasmosis in the United States Using National Electronic Health Record Data, 2013–2023</h3><svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0h-8m8 0v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="t-line meta"><span>The Journal of Infectious Diseases</span><span aria-hidden="true">·</span><span>2025</span></p></div><div class="t-body rich"><p>Bartels JGE, Camponuri SK, Snow TT, Morgan Bustamante BL, Kane NJ, Reynolds RM, <strong>Lee A</strong>, Hoffman MA, White TC, Remais JV, Head JR.</p></div></div></div></a>
+      <a class="entry" href="https://doi.org/10.1093/ofid/ofag094" target="_blank" rel="noopener noreferrer"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Epidemiology of Aspergillosis Diagnoses in U.S. Adults Using a National EHR Database, 2013–2023</h3><svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0h-8m8 0v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="t-line meta"><span>Open Forum Infectious Diseases</span><span aria-hidden="true">·</span><span>2026</span></p></div><div class="t-body rich"><p>Morgan Bustamante BL, Martinez EG, <strong>Lee A</strong>, Kane NJ, Camponuri SK, Reynolds RM, Snow TT, Bartels JGE, Hoffman M, Remais J, et al.</p></div></div></div></a>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">A Comparative Analysis Estimating Aspergillosis and Histoplasmosis Encounters among Inpatients in the United States Using Multi-Regional Electronic Health Record and National Discharge Data, 2014–2020</h3></div><p class="t-line meta"><span>AJE Advances: Research in Epidemiology</span><span aria-hidden="true">·</span><span>Under review</span></p></div><div class="t-body rich"><p>Morgan Bustamante BL, Bartels JGE, <strong>Lee A</strong>, Kane NJ, Reynolds RM, White TC, Hoffman MA, Head JR, Remais JV.</p></div></div></div></article>
+      </div>
+    </div></section>
+    <section class="band" aria-labelledby="s-education"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-education">Education</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">M.P.H. Epidemiology &amp; Biostatistics</h3></div><p class="t-line meta"><span>UC Berkeley School of Public Health</span><span aria-hidden="true">·</span><span>2025–2026</span></p></div><div class="t-body rich"><p>Select coursework: Biostatistics, Causal Inference for Public Health, Applied Machine Learning, Healthcare Information Systems, Epidemiologic Methods and Analysis, Multivariate Statistics, GIS and Spatial Analysis, Data Management, Health Care Finance, Strategic Management and the Health Sector.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">B.A. Public Health, Honors; Data Science Minor</h3></div><p class="t-line meta"><span>UC Berkeley College of Letters &amp; Science</span><span aria-hidden="true">·</span><span>2021–2025</span></p></div><div class="t-body rich"><p>Select coursework: Epidemiology and Human Disease, Health Policy and Management, Principles and Techniques of Data Science, Probability and Statistics, Linear Algebra and Differential Equations, Data Ethics, Biochemistry and Molecular Biology.</p></div></div></div></article>
+      </div>
+    </div></section>
+    <section class="band" aria-labelledby="s-skillsstack"><div class="cell cell--24" data-reveal>
+      <h2 class="t-h3" id="s-skillsstack">Skills / Stack</h2>
+      <div class="pills"><span class="pill">Predictive modeling</span><span class="pill">Machine learning</span><span class="pill">Causal inference</span><span class="pill">Bayesian modeling</span><span class="pill">Experimental design &amp; A/B testing</span><span class="pill">Cohort &amp; study design</span><span class="pill">Survival analysis</span><span class="pill">Time series &amp; forecasting</span><span class="pill">Clinical NLP</span><span class="pill">OCR &amp; document processing</span><span class="pill">LLMs &amp; AI agents</span><span class="pill">LLM output evaluation</span><span class="pill">Record linkage &amp; entity resolution</span><span class="pill">Data quality &amp; validation</span><span class="pill">Model deployment &amp; monitoring</span></div>
+      <div class="divider" role="presentation"></div>
+      <div class="logos"><a class="logo" href="https://www.python.org/" target="_blank" rel="noopener noreferrer" aria-label="Python"><span class="tile" style="--c:#3776AB"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg></span><span class="tip" aria-hidden="true">Python</span></a><a class="logo" href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer" aria-label="R"><span class="tile" style="--c:#276DC3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.746c-6.627 0-12 3.599-12 8.037 0 3.897 4.144 7.144 9.64 7.88V16.26c-2.924-.915-4.925-2.755-4.925-4.877 0-3.035 4.084-5.494 9.12-5.494 5.038 0 8.757 1.683 8.757 5.494 0 1.976-.999 3.379-2.662 4.272.09.066.174.128.258.216.169.149.25.363.372.544 2.128-1.45 3.44-3.437 3.44-5.631 0-4.44-5.373-8.038-12-8.038zm-2.111 4.99v13.516l4.093-.002-.002-5.291h1.1c.225 0 .321.066.549.25.272.22.715.982.715.982l2.164 4.063 4.627-.002-2.864-4.826s-.086-.193-.265-.383a2.22 2.22 0 00-.582-.416c-.422-.214-1.149-.434-1.149-.434s3.578-.264 3.578-3.826c0-3.562-3.744-3.63-3.744-3.63zm4.127 2.93l2.478.002s1.149-.062 1.149 1.127c0 1.165-1.149 1.17-1.149 1.17h-2.478zm1.754 6.119c-.494.049-1.012.079-1.54.088v1.807a16.622 16.622 0 002.37-.473l-.471-.891s-.108-.183-.248-.394c-.039-.054-.08-.098-.111-.137z"/></svg></span><span class="tip" aria-hidden="true">R</span></a><a class="logo" href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer" aria-label="SQL"><span class="tile" style="--c:#4169E1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg></span><span class="tip" aria-hidden="true">SQL</span></a><a class="logo" href="https://spark.apache.org/" target="_blank" rel="noopener noreferrer" aria-label="Apache Spark"><span class="tile" style="--c:#E25A1C"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.812 0c-.425.013-.845.215-1.196.605a3.593 3.593 0 00-.493.722c-.355.667-.425 1.415-.556 2.143a551.9 551.9 0 00-.726 4.087c-.027.16-.096.227-.244.273C5.83 8.386 4.06 8.94 2.3 9.514c-.387.125-.773.289-1.114.506-1.042.665-1.196 1.753-.415 2.71.346.422.79.715 1.284.936 1.1.49 2.202.976 3.3 1.47.019.01.036.013.053.019h-.004l1.306.535c0 .023.002.045 0 .073-.2 2.03-.39 4.063-.58 6.095-.04.419-.012.831.134 1.23.317.87 1.065 1.148 1.881.701.372-.204.666-.497.937-.818 1.372-1.623 2.746-3.244 4.113-4.872.111-.133.205-.15.363-.098.349.117.697.231 1.045.347h.001c.02.012.045.02.073.03l.142.042c1.248.416 2.68.775 3.929 1.19.4.132.622.164 1.045.098.311-.048.592-.062.828-.236.602-.33.995-.957.988-1.682-.005-.427-.154-.813-.35-1.186-.82-1.556-1.637-3.113-2.461-4.666-.078-.148-.076-.243.037-.375 1.381-1.615 2.756-3.236 4.133-4.855.272-.32.513-.658.653-1.058.308-.878-.09-1.57-1-1.741a2.783 2.783 0 00-1.235.069c-1.974.521-3.947 1.041-5.918 1.57-.175.047-.26.015-.355-.144a353.08 353.08 0 00-2.421-4.018 4.61 4.61 0 00-.652-.849c-.371-.37-.802-.549-1.227-.536zm.172 3.703a.592.592 0 01.189.211c.87 1.446 1.742 2.89 2.609 4.338.07.118.135.16.277.121 1.525-.41 3.052-.813 4.579-1.217.367-.098.735-.193 1.103-.289a.399.399 0 01-.1.2c-1.259 1.48-2.516 2.962-3.779 4.438-.11.13-.12.22-.04.37.937 1.803 1.768 3.309 2.498 4.76l-3.696-1.019c-.538-.18-1.077-.358-1.615-.539-.163-.055-.25-.03-.36.1-1.248 1.488-2.504 2.97-3.759 4.454a.398.398 0 01-.18.132c.035-.378.068-.757.104-1.136.149-1.572.297-3.144.451-4.716-.03-.318.117-.405-.322-.545-1.493-.593-3.346-1.321-4.816-1.905a.595.595 0 01.24-.134c1.797-.57 3.595-1.14 5.394-1.705.127-.04.199-.092.211-.233.013-.148.05-.294.076-.441.241-1.363.483-2.726.726-4.088.068-.386.14-.771.21-1.157z"/></svg></span><span class="tip" aria-hidden="true">Apache Spark</span></a><a class="logo" href="https://www.databricks.com/" target="_blank" rel="noopener noreferrer" aria-label="Databricks"><span class="tile" style="--c:#FF3621"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z"/></svg></span><span class="tip" aria-hidden="true">Databricks</span></a><a class="logo" href="https://cloud.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google Cloud"><span class="tile" style="--c:#4285F4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/></svg></span><span class="tip" aria-hidden="true">Google Cloud</span></a><a class="logo" href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer" aria-label="scikit-learn"><span class="tile" style="--c:#F7931E"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.601 5.53c-1.91.035-3.981.91-5.63 2.56-2.93 2.93-2.083 8.53-1.088 9.525.805.804 6.595 1.843 9.526-1.088a9.74 9.74 0 0 0 .584-.643c.043-.292.205-.66.489-1.106a1.848 1.848 0 0 1-.537.176c-.144.265-.37.55-.676.855-.354.335-.607.554-.76.656a.795.795 0 0 1-.437.152c-.35 0-.514-.308-.494-.924-.22.316-.425.549-.612.7a.914.914 0 0 1-.578.224c-.194 0-.36-.09-.496-.273a1.03 1.03 0 0 1-.193-.507 4.016 4.016 0 0 1-.726.583c-.224.132-.47.197-.74.197-.3 0-.543-.096-.727-.288a.978.978 0 0 1-.257-.524v.004c-.3.276-.564.48-.79.611a1.295 1.295 0 0 1-.649.197.693.693 0 0 1-.571-.275c-.145-.183-.218-.43-.218-.739 0-.464.101-1.02.302-1.67.201-.65.445-1.25.733-1.797l.842-.312a.21.21 0 0 1 .06-.013c.063 0 .116.047.157.14.04.095.061.221.061.38 0 .451-.104.888-.312 1.31-.207.422-.532.873-.974 1.352-.018.23-.027.388-.027.474 0 .193.036.345.106.458.071.113.165.169.282.169a.71.71 0 0 0 .382-.13c.132-.084.333-.26.602-.523.028-.418.187-.798.482-1.142.324-.38.685-.569 1.08-.569.206 0 .37.054.494.16a.524.524 0 0 1 .186.417c0 .458-.486.829-1.459 1.114.088.43.32.646.693.646a.807.807 0 0 0 .417-.117c.129-.076.321-.243.575-.497.032-.252.118-.495.259-.728.182-.3.416-.544.701-.73.285-.185.537-.278.756-.278.276 0 .47.127.58.381l.677-.374h.186l-.292.971c-.15.488-.226.823-.226 1.004 0 .19.067.285.202.285.086 0 .181-.045.285-.137.104-.092.25-.232.437-.42v.001c.143-.155.274-.32.392-.494-.19-.084-.285-.21-.285-.375 0-.17.058-.352.174-.545.116-.194.275-.29.479-.29.172 0 .258.088.258.265 0 .139-.05.338-.149.596.367-.04.687-.32.961-.842l.228-.01c1.059-2.438.828-5.075-.83-6.732-1.019-1.02-2.408-1.5-3.895-1.471zm4.725 8.203a8.938 8.938 0 0 1-1.333 2.151 1.09 1.09 0 0 0-.012.147c0 .168.047.309.14.423.092.113.206.17.34.17.296 0 .714-.264 1.254-.787-.001.04-.003.08-.003.121 0 .146.012.368.036.666l.733-.172c0-.2.003-.357.01-.474.01-.157.033-.33.066-.517.02-.11.07-.216.152-.315l.186-.216a5.276 5.276 0 0 1 .378-.397c.062-.055.116-.099.162-.13a.26.26 0 0 1 .123-.046c.055 0 .083.035.083.106 0 .07-.052.236-.156.497-.194.486-.292.848-.292 1.084 0 .175.046.314.136.418a.45.45 0 0 0 .358.155c.365 0 .803-.269 1.313-.808v-.381c-.361.426-.623.64-.784.64-.109 0-.163-.067-.163-.2 0-.1.065-.316.195-.65.19-.486.285-.836.285-1.048a.464.464 0 0 0-.112-.319.36.36 0 0 0-.282-.127c-.165 0-.354.077-.567.233-.213.156-.5.436-.863.84.053-.262.165-.622.335-1.08l-.809.156a6.54 6.54 0 0 0-.399 1.074c-.04.156-.07.316-.092.48a7.447 7.447 0 0 1-.49.45.38.38 0 0 1-.229.08.208.208 0 0 1-.174-.082.352.352 0 0 1-.064-.222c0-.1.019-.214.056-.343.038-.13.12-.373.249-.731l.308-.849zm-17.21-2.927c-.863-.016-1.67.263-2.261.854-1.352 1.352-1.07 3.827.631 5.527 1.7 1.701 4.95 1.21 5.527.632.467-.466 1.07-3.827-.631-5.527-.957-.957-2.158-1.465-3.267-1.486zm12.285.358h.166v.21H15.4zm.427 0h.166v.865l.46-.455h.195l-.364.362.428.684h-.198l-.357-.575-.164.166v.41h-.166zm1.016 0h.166v.21h-.166zm.481.122h.166v.288h.172v.135h-.172v.717c0 .037.006.062.02.075.012.013.037.02.074.02a.23.23 0 0 0 .078-.01v.141a.802.802 0 0 1-.136.014.23.23 0 0 1-.15-.043.15.15 0 0 1-.052-.123v-.79h-.141v-.136h.141zm-3.562.258c.081 0 .15.012.207.038.057.024.1.061.13.11s.045.106.045.173h-.176c-.006-.111-.075-.167-.208-.167a.285.285 0 0 0-.164.041.134.134 0 0 0-.06.117c0 .035.015.065.045.088.03.024.08.044.15.06l.16.039a.47.47 0 0 1 .224.105c.047.046.07.108.07.186a.3.3 0 0 1-.052.175.327.327 0 0 1-.152.116.585.585 0 0 1-.226.041c-.136 0-.24-.03-.309-.088-.069-.059-.105-.149-.109-.269h.176c.004.037.01.065.017.084a.166.166 0 0 0 .034.054c.044.043.112.065.204.065a.31.31 0 0 0 .177-.045.139.139 0 0 0 .067-.119.116.116 0 0 0-.038-.09.287.287 0 0 0-.124-.055l-.156-.038a1.248 1.248 0 0 1-.159-.05.359.359 0 0 1-.098-.061.22.22 0 0 1-.058-.083.32.32 0 0 1-.016-.108c0-.096.036-.174.109-.232a.45.45 0 0 1 .29-.087zm1.035 0a.46.46 0 0 1 .202.043.351.351 0 0 1 .187.212.577.577 0 0 1 .023.126h-.168a.256.256 0 0 0-.078-.168.242.242 0 0 0-.17-.06.248.248 0 0 0-.155.05.306.306 0 0 0-.1.144.662.662 0 0 0-.034.224.58.58 0 0 0 .035.214.299.299 0 0 0 .101.135.261.261 0 0 0 .157.048c.142 0 .227-.084.256-.252h.167a.519.519 0 0 1-.065.22.35.35 0 0 1-.146.138.464.464 0 0 1-.216.048.448.448 0 0 1-.246-.066.441.441 0 0 1-.161-.192.703.703 0 0 1-.057-.293c0-.085.01-.163.032-.233a.522.522 0 0 1 .095-.182.403.403 0 0 1 .15-.117.453.453 0 0 1 .191-.04zm.603.03h.166v1.046H15.4zm1.443 0h.166v1.046h-.166zm-5.05.618c-.08 0-.2.204-.356.611-.155.407-.308.977-.459 1.71.281-.312.509-.662.683-1.05.175-.387.262-.72.262-.999a.455.455 0 0 0-.036-.197c-.025-.05-.056-.075-.093-.075zm4.662 1.797c-.221 0-.431.188-.629.563-.197.376-.296.722-.296 1.038 0 .12.029.216.088.29a.273.273 0 0 0 .223.111c.221 0 .43-.188.625-.565.196-.377.294-.725.294-1.043a.457.457 0 0 0-.083-.29.269.269 0 0 0-.222-.104zm-2.848.007c-.146 0-.285.11-.417.333-.133.222-.2.51-.2.866.566-.159.849-.452.849-.881 0-.212-.077-.318-.232-.318Z"/></svg></span><span class="tip" aria-hidden="true">scikit-learn</span></a><a class="logo" href="https://pytorch.org/" target="_blank" rel="noopener noreferrer" aria-label="PyTorch"><span class="tile" style="--c:#EE4C2C"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z"/></svg></span><span class="tip" aria-hidden="true">PyTorch</span></a><a class="logo" href="https://claude.com/product/claude-code" target="_blank" rel="noopener noreferrer" aria-label="Claude Code"><span class="tile" style="--c:#D97757"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span><span class="tip" aria-hidden="true">Claude Code</span></a><a class="logo" href="https://github.com/lee-aidan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><span class="tile" style="--c:#181717"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span class="tip" aria-hidden="true">GitHub</span></a></div>
+    </div></section>
+    <section class="band" aria-labelledby="s-toolkit"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-toolkit">Toolkit</h2>
+      <div class="grid-rows t-body"><div class="grid-row"><span>Python</span><span>pandas, NumPy, SciPy, statsmodels, scikit-learn, XGBoost, PyTorch, spaCy</span></div><div class="grid-row"><span>R</span><span>tidyverse, ggplot2, survival, lme4, tidymodels, survey</span></div><div class="grid-row"><span>SQL</span><span>BigQuery, Snowflake, PostgreSQL, SQLite</span></div><div class="grid-row"><span>Big data &amp; cloud</span><span>Apache Spark (PySpark, SparkR), Databricks, Google Cloud (BigQuery, Vertex AI), AWS</span></div><div class="grid-row"><span>AI &amp; LLMs</span><span>Claude Code, LLM APIs, named entity recognition, text classification, prompt design, retrieval-augmented generation, agent workflows, rubric-based and human-in-the-loop evaluation</span></div><div class="grid-row"><span>Engineering &amp; MLOps</span><span>Git/GitHub, Docker, MLflow, Airflow, REST APIs, CI/CD</span></div><div class="grid-row"><span>Clinical &amp; claims data</span><span>EHR (Epic), medical and pharmacy claims, provider data; ICD-10-CM, CPT, SNOMED CT, LOINC, RxNorm, NDC, GPI; HL7, FHIR, OMOP</span></div><div class="grid-row"><span>Healthcare measures</span><span>Medication adherence (PDC, persistence), HEDIS, CMS Star Ratings, risk adjustment (HCC), HIPAA and PHI</span></div><div class="grid-row"><span>Visualization</span><span>Tableau, Power BI, Looker, Streamlit, Plotly</span></div><div class="grid-row"><span>Other</span><span>SAS, JavaScript, HTML, CSS, LaTeX</span></div></div>
+    </div></section>
+    <section class="band" aria-labelledby="s-certifications"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-certifications">Certifications</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Public Health Informatics &amp; Data Systems Certificate</h3></div><p class="t-line meta"><span>CCPHIT</span><span aria-hidden="true">·</span><span>May 2025</span></p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Biomedical Research Certification</h3></div><p class="t-line meta"><span>CITI Program</span><span aria-hidden="true">·</span><span>Oct 2024</span></p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Social &amp; Behavioral Research Certification</h3></div><p class="t-line meta"><span>CITI Program</span><span aria-hidden="true">·</span><span>Oct 2024</span></p></div></div></div></article>
+      </div>
+    </div></section>
   </main>
 
+  <footer class="band">
+    <div class="cell cell--footer t-footer">
+      <div class="foot-line"><span>© 2026 Aidan Lee</span></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

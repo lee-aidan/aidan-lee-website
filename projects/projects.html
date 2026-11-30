@@ -1,154 +1,69 @@
-<!-- projects/project.html -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Aidan Lee | Projects</title>
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <meta name="description" content="Research collaborations, applied informatics work and personal projects by Aidan Lee." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://lee-aidan.github.io/aidan-lee-website/projects/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aidan Lee | Projects" />
+  <meta property="og:description" content="Research collaborations, applied informatics work and personal projects by Aidan Lee." />
+  <meta property="og:url" content="https://lee-aidan.github.io/aidan-lee-website/projects/projects.html" />
+  <meta property="og:image" content="https://lee-aidan.github.io/aidan-lee-website/assets/img/headshot.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=9" />
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="site-inner">
-      <nav class="nav" aria-label="Site navigation">
-        <div class="nav-links">
-          <a href="../index.html" class="nav-link">About</a>
-          <a href="./projects.html" class="nav-link active">Projects</a>
-          <a href="../cv.html" class="nav-link">CV</a>
-          <a href="../contact.html" class="nav-link">Contact</a>
-        </div>
-      </nav>
-    </div>
+  <header>
+    <nav class="band" aria-label="Site"><div class="cell cell--header" data-reveal>
+      <ul class="nav"><li><a href="../index.html">About</a></li><li><a href="../cv.html">Resume</a></li><li><a href="../projects/projects.html" aria-current="page">Projects</a></li></ul>
+    </div></nav>
   </header>
 
-  <!-- Projects -->
-  <main class="projects-section">
-    <div class="site-inner">
-      <div class="projects-container">
-
-        <!-- Page Title (independent scale from section headings) -->
-        <header class="projects-header">
-          <h1 class="projects-page-title">Projects</h1>
-          <p class="projects-subtitle">
-            Current research collaborations, applied informatics work, and personal explorations.
-
-            <em>Note: Write-ups and interactive tools for each project are under construction.</em>
-          </p>
-        </header>
-
-        <!-- Current Projects -->
-        <section class="projects-block" aria-labelledby="current-projects">
-          <h2 class="projects-section-title" id="current-projects">Current Projects</h2>
-
-          <section class="projects-grid" aria-label="Current project list">
-            <article class="project-card">
-              <h3 class="project-name">Data-Driven Severity Phenotyping of Rare Fungal Infections Using Electronic Health Records</h3>
-              <p class="project-desc">
-                For my master’s capstone, I’m analyzing large-scale electronic health record (EHR) data to characterize how disease severity
-                manifests in the rare fungal infections histoplasmosis and blastomycosis. I’m using EHR-derived clinical indicators—including diagnoses,
-                care setting utilization, comorbidity burden, and antifungal treatment patterns—to model patient trajectories across acute, post-acute,
-                and longer-term phases of illness. By applying unsupervised statistical methods to these multidimensional indicators, I aim to identify
-                data-driven severity phenotypes that are clinically interpretable and reflect real-world disease complexity, particularly in contexts where
-                prospective cohort studies are infeasible due to disease rarity.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name"><em>CocciCast:</em> Automated Coccidioidomycosis Forecasting Platform</h3>
-              <p class="project-desc">
-                In collaboration with PhD candidate Simon Camponuri, I’m developing a user-facing web platform for an automated coccidioidomycosis (Valley fever)
-                forecasting model in California. My work focuses on building the data infrastructure and automation pipeline that ingests historical and ongoing
-                environmental data alongside coccidioidomycosis case data, and integrates these inputs with an established environmental forecasting model described
-                <a href="https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(22)00202-9/fulltext" target="_blank" rel="noopener noreferrer">here</a>.
-                The goal is to support scalable, reproducible cocci risk forecasting by streamlining data updates and model execution within an accessible web-based UI.
-              </p>
-            </article>
-          </section>
-        </section>
-
-        <!-- Professional Projects -->
-        <section class="projects-block" aria-labelledby="professional-projects">
-          <h2 class="projects-section-title" id="professional-projects">Professional Projects</h2>
-
-          <section class="projects-grid" aria-label="Professional project list">
-            <article class="project-card">
-              <h3 class="project-name">Estimating the Burden of Underreported Fungal Diseases in the United States</h3>
-              <p class="project-desc">
-                Using large-scale electronic health records and U.S. Census data, I estimate the prevalence of multiple invasive fungal diseases at national and state levels,
-                including in states where these infections are not reportable. I model demographic, geographic, and climate-associated risk factors to identify patterns in
-                individual- and population-level disease risk. This work addresses major gaps in fungal disease surveillance and contributes to national estimates of fungal burden.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name">Benchmarking EHR-Derived Fungal Disease Estimates Against National Inpatient Data</h3>
-              <p class="project-desc">
-                To evaluate the reliability of electronic health record data for fungal disease surveillance, I benchmarked EHR-derived estimates of histoplasmosis and blastomycosis
-                against the HCUP National Inpatient Sample. This project assesses how well real-world clinical data capture national patterns of disease and informs best practices for
-                using EHRs in epidemiologic research on underreported infections.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name">Automated Crosswalk Generation for Clinical Diagnostic Code Standardization</h3>
-              <p class="project-desc">
-                I developed a web-scraping–based informatics pipeline to harmonize clinical diagnostic codes across ICD-9, SNOMED CT, and ICD-10 for large-scale fungal disease surveillance.
-                Given an ICD-9 or SNOMED CT input code, the system programmatically queries authoritative online resources, extracts hierarchical and relational mappings, and applies rule-based
-                validation to generate standardized ICD-10 equivalents. This tool supports reproducible epidemiologic analyses by enabling consistent case identification across heterogeneous
-                clinical datasets and legacy health record systems.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name">Automated Overdose Surveillance from Unstructured Public Health Records</h3>
-              <p class="project-desc">
-                For Marin County Health and Human Services, I developed an automated OCR-based pipeline to process Poison Control and Coroner’s Office reports ingested as PDFs. Using robust
-                text parsing, cleaning, and validation scripts, I transformed over a decade of unstructured historical records into tabulated data suitable for analysis. I then conducted
-                epidemiologic analyses on these data to support internal dashboards, surveillance, and public health reporting.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name">Building and Analyzing a Global Dataset of Historical Tax Revolts</h3>
-              <p class="project-desc">
-                I built an informatics pipeline to structure nearly 400 historical tax revolt events from an unstructured economic history text and conducted computational analyses using NLP
-                and large language model APIs to classify revolt characteristics and infer spatiotemporal patterns, supporting early dissertation research by Economics PhD candidate Eva Davoine.
-              </p>
-            </article>
-          </section>
-        </section>
-
-        <!-- Personal Projects -->
-        <section class="projects-block" aria-labelledby="personal-projects">
-          <h2 class="projects-section-title" id="personal-projects">Personal Projects</h2>
-
-          <section class="projects-grid" aria-label="Personal project list">
-            <article class="project-card">
-              <h3 class="project-name">A Multimodal Analysis of <em>Getting Killed</em> by Geese</h3>
-              <p class="project-desc">
-                Blending my two passions of music and quantitative data analysis, I explore the sonic and lyrical elements of <em>Getting Killed,</em>
-                the latest EP by booming NY rock band, Geese. Using audio embeddings and text analysis, I compare relationships between tracks and explore
-                how these patterns align with listener response.
-              </p>
-            </article>
-
-            <article class="project-card">
-              <h3 class="project-name">Website Development</h3>
-              <p class="project-desc">
-                What began as an exercise in learning new coding languages, building websites for myself and friends has gradually become a space to
-                explore how people interact with information. As I work through these projects, I’ve become more aware of my place in a growing digital
-                age and how my decisions can meaningfully shape how information is accessed and understood.
-              </p>
-            </article>
-          </section>
-        </section>
-
+  <main id="main">
+    <div class="band"><div class="cell page-title" data-reveal>
+      <h1 class="t-h1">Projects</h1>
+      <p class="t-body">Current research collaborations, applied informatics work and personal explorations. Write-ups and interactive tools for each project are in progress.</p>
+    </div></div>
+    <section class="band" aria-labelledby="s-currentprojects"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-currentprojects">Current Projects</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Data-Driven Severity Phenotyping of Rare Fungal Infections Using Electronic Health Records</h3></div><p class="t-line meta"><span>MPH capstone</span><span aria-hidden="true">·</span><span>EHR</span><span aria-hidden="true">·</span><span>Unsupervised learning</span></p></div><div class="t-body rich"><p>For my master's capstone, I'm using large-scale EHR data to define data-driven severity phenotypes for the rare fungal infections histoplasmosis and blastomycosis. I model patient trajectories across acute, post-acute and longer-term phases from diagnoses, care-setting utilization, comorbidity burden and antifungal treatment patterns, then apply unsupervised learning to find clinically interpretable severity groups. The approach is designed for rare conditions where prospective cohort studies aren't feasible.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4"><em>CocciCast:</em> Automated Coccidioidomycosis Forecasting Platform</h3></div><p class="t-line meta"><span>Remais Lab</span><span aria-hidden="true">·</span><span>Forecasting</span><span aria-hidden="true">·</span><span>Data pipeline</span></p></div><div class="t-body rich"><p>With PhD candidate Simon Camponuri, I'm building a web platform that automates Valley fever (coccidioidomycosis) forecasting in California. I own the data infrastructure: an automated pipeline that ingests historical and ongoing environmental and case data and feeds an established forecasting model, described <a href="https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(22)00202-9/fulltext" target="_blank" rel="noopener noreferrer">here</a>. The goal is scalable, reproducible risk forecasts that public health teams can use through a simple web interface.</p></div></div></div></article>
       </div>
-    </div>
+    </div></section>
+    <section class="band" aria-labelledby="s-professionalprojects"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-professionalprojects">Professional Projects</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Building and Analyzing a Global Dataset of Historical Tax Revolts</h3></div><p class="t-line meta"><span>Economics research</span><span aria-hidden="true">·</span><span>LLMs</span><span aria-hidden="true">·</span><span>AI agents</span></p></div><div class="t-body rich"><p>I built an LLM-driven abstraction pipeline that turned an unstructured economic history text into a structured dataset of nearly 400 historical tax revolt events. Language models assigned every event to one of 10 broad categories, each with a confidence score and written reasoning, and a separate AI agent then audited those outputs for validity before analysis. The dataset supports spatiotemporal analysis of revolt patterns for early dissertation research by Economics PhD candidate Eva Davoine.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Estimating the Burden of Underreported Fungal Diseases in the United States</h3></div><p class="t-line meta"><span>Remais Lab</span><span aria-hidden="true">·</span><span>EHR</span><span aria-hidden="true">·</span><span>Census</span><span aria-hidden="true">·</span><span>Risk modeling</span></p></div><div class="t-body rich"><p>I estimate the prevalence of multiple invasive fungal diseases at national and state levels from large-scale EHR and U.S. Census data, including in states where these infections aren't reportable. Using GLMs and Bayesian post-stratification, I model demographic, geographic and climate-associated risk factors to show where disease burden concentrates. The work fills major gaps in fungal disease surveillance and has contributed to three publications, two peer-reviewed and one under review.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Benchmarking EHR-Derived Fungal Disease Estimates Against National Inpatient Data</h3></div><p class="t-line meta"><span>Remais Lab</span><span aria-hidden="true">·</span><span>EHR</span><span aria-hidden="true">·</span><span>HCUP NIS</span></p></div><div class="t-body rich"><p>To test whether EHR data can be trusted for fungal disease surveillance, I benchmarked EHR-derived estimates of histoplasmosis and blastomycosis against the HCUP National Inpatient Sample. The comparison shows how well real-world clinical data capture national disease patterns and informs best practices for using EHRs to study underreported infections.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Automated Crosswalk Generation for Clinical Diagnostic Code Standardization</h3></div><p class="t-line meta"><span>Remais Lab</span><span aria-hidden="true">·</span><span>ICD-9</span><span aria-hidden="true">·</span><span>SNOMED CT</span><span aria-hidden="true">·</span><span>ICD-10</span></p></div><div class="t-body rich"><p>I built a web-scraping informatics pipeline that harmonizes diagnostic codes across ICD-9, SNOMED CT and ICD-10 for large-scale fungal disease surveillance. Given an ICD-9 or SNOMED CT code, it queries authoritative sources, extracts hierarchical and relational mappings, and applies rule-based validation to produce standardized ICD-10 equivalents. The result is consistent case identification across heterogeneous clinical datasets and legacy record systems.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Automated Overdose Surveillance from Unstructured Public Health Records</h3></div><p class="t-line meta"><span>Marin County HHS</span><span aria-hidden="true">·</span><span>OCR</span><span aria-hidden="true">·</span><span>Surveillance</span></p></div><div class="t-body rich"><p>For Marin County Health and Human Services, I built an automated OCR pipeline that processes Poison Control and Coroner's Office reports received as PDFs. Parsing, cleaning and validation scripts turned more than a decade of unstructured historical records into structured tables, saving weeks of manual data entry. I then analyzed the data to support internal dashboards, surveillance and public health reporting.</p></div></div></div></article>
+      </div>
+    </div></section>
+    <section class="band" aria-labelledby="s-personalprojects"><div class="cell " data-reveal>
+      <h2 class="t-h3" id="s-personalprojects">Personal Projects</h2>
+      <div class="entries">
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">A Multimodal Analysis of <em>Getting Killed</em> by Geese</h3></div><p class="t-line meta"><span>Personal</span><span aria-hidden="true">·</span><span>Audio embeddings</span><span aria-hidden="true">·</span><span>Text analysis</span></p></div><div class="t-body rich"><p>Blending music and quantitative analysis, I explore the sonic and lyrical elements of <em>Getting Killed</em>, the latest EP by NY rock band Geese. Using audio embeddings and text analysis, I compare relationships between tracks and explore how these patterns align with listener response.</p></div></div></div></article>
+      <article class="entry"><div class="entry__body"><div class="pos"><div><div class="pos__title"><h3 class="t-h4">Website Development</h3></div><p class="t-line meta"><span>Personal</span><span aria-hidden="true">·</span><span>Web</span></p></div><div class="t-body rich"><p>What began as an exercise in learning new languages by building websites for myself and friends has become a space to explore how people interact with information, and how design decisions shape how information is accessed and understood.</p></div></div></div></article>
+      </div>
+    </div></section>
   </main>
 
+  <footer class="band">
+    <div class="cell cell--footer t-footer">
+      <div class="foot-line"><span>© 2026 Aidan Lee</span></div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>
